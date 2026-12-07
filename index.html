@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shannon to Galway, with Garth at the end · Ireland 27 May – 2 June 2027</title>
-<meta name="description" content="A seven-day Ireland road trip from Shannon to Galway through the Cliffs of Moher, the Burren and Connemara, built around Garth Brooks at Pearse Stadium on Sunday 30 May 2027.">
+<title>Dublin to Galway, with Garth in the middle · Ireland 28 May – 3 June 2027</title>
+<meta name="description" content="A seven-day Ireland road trip from Dublin to Galway and back through the Cliffs of Moher, the Burren, the Aran Islands and Connemara, built around Garth Brooks at Pearse Stadium on Sunday 30 May 2027.">
 <script>
   // Apply the saved or system theme before first paint to avoid a flash.
   (function () {
@@ -125,10 +125,10 @@
 
   /* Map */
   .map-card { background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 18px; box-shadow: var(--shadow); }
-  .map-layout { display: grid; grid-template-columns: 1.1fr .9fr; gap: 22px; align-items: start; }
+  .map-layout { display: grid; grid-template-columns: 1fr; gap: 18px; align-items: start; }
   .map-layout > div { min-width: 0; }
   .map-scroll { overflow-x: auto; border-radius: 16px; }
-  #map { display: block; width: 100%; min-width: 440px; height: auto; border-radius: 16px; background: var(--sea); }
+  #map { display: block; width: 100%; min-width: 700px; height: auto; border-radius: 16px; background: var(--sea); }
   #map .land { fill: var(--land); stroke: var(--land-line); stroke-width: 1.5; stroke-linejoin: round; }
   #map .aran { stroke: var(--land-line); stroke-width: 7; stroke-linecap: round; fill: none; }
   #map .route { fill: none; stroke-width: 4.5; stroke-linecap: round; stroke-linejoin: round; transition: opacity .2s; }
@@ -144,7 +144,7 @@
   .daychips button { border: 1px solid var(--line); background: var(--surface-2); color: var(--text); border-radius: 999px; padding: 6px 13px; font: 500 13.5px Inter, sans-serif; cursor: pointer; }
   .daychips button:hover { border-color: var(--accent); }
   .daychips button[aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
-  .legend { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+  .legend { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 28px; }
   .legend li { display: grid; grid-template-columns: 14px 1fr; gap: 10px; align-items: start; font-size: 14.5px; }
   .legend i { width: 14px; height: 14px; border-radius: 50%; margin-top: 5px; display: block; }
   .legend strong { display: block; }
@@ -240,6 +240,7 @@
     .slots li { grid-template-columns: 1fr; gap: 4px; }
     .facts div { grid-template-columns: 1fr; gap: 0; }
     .timeline { padding-left: 24px; }
+    .legend { grid-template-columns: 1fr; }
     .day::before { left: -25px; }
     .timeline::before { left: 5px; }
     .day { padding: 18px 18px; }
@@ -259,7 +260,7 @@
 
 <header class="nav">
   <div class="wrap">
-    <a class="brand" href="#top">Shannon <span>→</span> Galway</a>
+    <a class="brand" href="#top">Dublin <span>→</span> Galway</a>
     <ul>
       <li><a href="#route">Route</a></li>
       <li><a href="#days">Day by day</a></li>
@@ -278,13 +279,14 @@
     <div class="wrap">
       <div class="hero-grid">
         <div>
-          <div class="eyebrow">27 May – 2 June 2027 · two people · one rental car</div>
-          <h1>Shannon to Galway, <em>with Garth at the end</em></h1>
-          <p class="lead">A seven-day loop through the Cliffs of Moher, the Burren and Connemara, with two full days before the show and two after. The centrepiece is Sunday 30 May at Pearse Stadium.</p>
+          <div class="eyebrow">28 May – 3 June 2027 · two people · Dublin in and out</div>
+          <h1>Dublin to Galway, <em>with Garth in the middle</em></h1>
+          <p class="lead">A seven-day loop from Dublin to the Cliffs of Moher, the Burren and Galway, with the Aran Islands and Connemara as a weather-flexible pair. The centrepiece is Sunday 30 May at Pearse Stadium.</p>
           <ul class="chips">
-            <li>Fly into Shannon</li>
+            <li>Copenhagen to Dublin</li>
             <li>Rental car</li>
             <li>Doolin trad night</li>
+            <li>Aran Islands + Connemara</li>
             <li>Pitch standing · Green Route</li>
           </ul>
           <div class="cta">
@@ -313,9 +315,9 @@
       </div>
 
       <div class="stats">
-        <div class="stat"><b>7</b><span>days, Thu 27 May to Wed 2 June</span></div>
-        <div class="stat"><b>6</b><span>nights in 4 stays</span></div>
-        <div class="stat"><b>3</b><span>bases: Shannon, Doolin, Galway</span></div>
+        <div class="stat"><b>7</b><span>days, Fri 28 May to Thu 3 June</span></div>
+        <div class="stat"><b>6</b><span>nights in 3 stays</span></div>
+        <div class="stat"><b>3</b><span>bases: Doolin, Galway, Malahide</span></div>
         <div class="stat"><b>1</b><span>big night at Pearse Stadium</span></div>
       </div>
     </div>
@@ -327,17 +329,17 @@
       <div class="sec-head">
         <span class="sec-num">01</span>
         <h2>The route</h2>
-        <p>Out along the Clare coast, across the Burren into Galway, a loop through Connemara, then back south through the quiet middle. Tap a day to light up its leg.</p>
+        <p>West across the middle on day one, up the Clare coast and through the Burren to Galway, two flexible days for the Aran Islands and Connemara, then back east to Dublin. Tap a day to light up its leg.</p>
       </div>
 
       <div class="map-card">
         <div class="map-layout">
+          <div class="daychips" id="daychips" role="group" aria-label="Choose a day to highlight"></div>
           <div>
-            <div class="map-scroll"><svg id="map" viewBox="0 0 560 640" role="img" aria-label="Schematic map of the route from Shannon to Galway and Connemara"></svg></div>
-            <p class="map-note">Schematic map: coastline simplified, not for navigation. Use your sat nav for the real roads.</p>
+            <div class="map-scroll"><svg id="map" viewBox="0 0 915 430" role="img" aria-label="Schematic map of the route from Dublin across Ireland to Doolin, Galway and back"></svg></div>
+            <p class="map-note">Schematic map: coastline simplified, not for navigation. Dotted lines are ferry, on-foot, optional or return legs. Use your sat nav for the real roads.</p>
           </div>
           <div>
-            <div class="daychips" id="daychips" role="group" aria-label="Choose a day to highlight"></div>
             <ul class="legend" id="legend"></ul>
             <div class="key">
               <span class="k-base">Where you sleep</span>
@@ -357,55 +359,42 @@
       <div class="sec-head">
         <span class="sec-num">02</span>
         <h2>Day by day</h2>
-        <p>Times assume you land at Shannon on Thursday morning or early afternoon. Drive times are rough and do not include stops. Check opening hours for late May closer to the date.</p>
+        <p>Times assume you land in Dublin at 08:05 on Friday and fly home at 16:35 on Thursday. Drive times are rough and do not include stops. Check opening hours for late May closer to the date.</p>
       </div>
 
       <div class="timeline">
 
         <article class="day" data-day="1">
           <div class="day-top">
-            <h3><small>Day 1 · Thu 27 May</small>Land at Shannon, easy first miles</h3>
-            <div class="tags"><span class="tag">Drive ~20 min</span><span class="tag sleep">Sleep: Bunratty / Shannon</span></div>
+            <h3><small>Day 1 · Fri 28 May</small>Dublin to the Clare coast</h3>
+            <div class="tags"><span class="tag">Drive ~4.5 h + stops</span><span class="tag sleep">Sleep: Doolin</span></div>
           </div>
-          <p class="sum">Collect the car and get used to the left side of the road on a very short hop.</p>
+          <p class="sum">Collect the car, cross the middle of the country on the motorway, and finish on the Atlantic coast with live music.</p>
           <ul class="slots">
-            <li><span class="when">Arrive</span><p>Pick up the rental at the airport. Book an automatic if you are not used to a manual on the left, and photograph every panel before you leave the car park.</p></li>
-            <li><span class="when">Afternoon</span><p>Bunratty Castle and Folk Park is about 15 minutes away: a 15th-century castle with a recreated village. <span class="tip">Check the last entry time. If you land late, skip it and just walk around the castle grounds.</span></p></li>
-            <li><span class="when">Evening</span><p>Dinner at one of the pubs beside the castle, then an early night. Friday starts early.</p></li>
+            <li><span class="when">Arrive</span><p>Land at 08:05, then pick up the rental at the airport car hire centre. Book an automatic if you are not used to a manual on the left, and photograph every panel before you leave. Leaving by about 10:00 is realistic. <span class="tip">You are on motorways within minutes, which is a gentler start than city streets. The M50 near Dublin has a barrier-free toll with no booths, so ask the rental desk how they charge it.</span></p></li>
+            <li><span class="when">Afternoon</span><p>Head west on the M7, then the M18 towards Ennis. Bunratty Castle and Folk Park is almost three hours from Dublin, so you arrive after lunch with plenty of time. Listings show it open daily until 17:30, with last entry to the castle at 16:00 and to the Folk Park at 16:30. <span class="tip">Check the May hours. After a 4 a.m. start from Denmark, skip it if you are flagging and you reach Doolin by about 14:00 instead.</span></p></li>
+            <li><span class="when">Late day</span><p>Drive on through Ennis and Lahinch to Doolin, about 1 h 15 min to 1 h 30 min from Bunratty. Check in and rest.</p></li>
+            <li><span class="when">Evening</span><p>Doolin's three famous music pubs are Gus O'Connor's, McGann's and McDermott's. Summer sessions usually start around 9:00 to 9:30. <span class="tip">Eat dinner at about 7 to get a table, then walk to the pub for the music. No driving after a pint.</span></p></li>
           </ul>
         </article>
 
         <article class="day" data-day="2">
           <div class="day-top">
-            <h3><small>Day 2 · Fri 28 May</small>Cliffs of Moher and Doolin</h3>
-            <div class="tags"><span class="tag">Drive ~1 h + hops</span><span class="tag sleep">Sleep: Doolin</span></div>
+            <h3><small>Day 2 · Sat 29 May</small>Cliffs of Moher, the Burren, then Galway</h3>
+            <div class="tags"><span class="tag">Drive ~2.5 h + stops</span><span class="tag sleep">Sleep: Galway (4 nights)</span></div>
           </div>
-          <p class="sum">The classic first look at Ireland's west coast, followed by the village that calls itself the home of trad music.</p>
+          <p class="sum">The classic first look at the west coast, then bare limestone and a castle on the bay, before you unpack once in Galway.</p>
           <ul class="slots">
-            <li><span class="when">Morning</span><p>Leave by about 7:30 and be at the Cliffs of Moher for an early slot. Spend one and a half to two hours on the paved clifftop paths and at O'Brien's Tower. <span class="tip">Tickets are timed and cheaper online, and the busy window is 11:00 to 16:00, so book before 11. Check the opening hours for late May.</span></p></li>
-            <li><span class="when">Midday</span><p>Drive the short stretch to Liscannor and Lahinch for a coffee on the front, then lunch in Doolin.</p></li>
-            <li><span class="when">Afternoon</span><p>Doolin Cave (it has a huge hanging stalactite), or a walk on the coastal path. Check in early and rest.</p></li>
-            <li><span class="when">Evening</span><p>Doolin's three famous music pubs are Gus O'Connor's, McGann's and McDermott's. Summer sessions usually start around 9:00 to 9:30. <span class="tip">Eat dinner at about 7 to get a table, then walk to the pub for the music.</span></p></li>
+            <li><span class="when">Morning</span><p>Be at the Cliffs of Moher for the earliest timed slot you can book. It is about 10 minutes from Doolin. Spend one and a half to two hours on the paved clifftop paths and at O'Brien's Tower. <span class="tip">Tickets are timed and cheaper online, and the busy window is 11:00 to 16:00, so go before then. The cliffs can close in strong wind, so check the status page at cliffsofmoher.ie that morning.</span></p></li>
+            <li><span class="when">Midday</span><p>Take the coast road from Doolin through Fanore and around Black Head to Ballyvaughan for lunch. It is narrow but one of the best drives on the trip. <span class="tip">The Cliffs of Moher site says this coastal road adds about 20 minutes compared with the direct road.</span></p></li>
+            <li><span class="when">Afternoon</span><p>Pick one near Ballyvaughan: Poulnabrone portal tomb, a Neolithic stone monument, or Aillwee Cave. Then stop at Kinvara for Dunguaire Castle, a 16th-century tower house on the water.</p></li>
+            <li><span class="when">Evening</span><p>Reach Galway by about 17:00 and check in. Ask the hotel about parking. Book dinner ahead because the city fills up on show weekend. Pubs well known for sessions include Tigh Neachtain, Tí Joe Watty's, Tigh Cóilí and The Crane Bar.</p></li>
           </ul>
         </article>
 
         <article class="day" data-day="3">
           <div class="day-top">
-            <h3><small>Day 3 · Sat 29 May</small>Across the Burren to Galway</h3>
-            <div class="tags"><span class="tag">Drive ~2 h + stops</span><span class="tag sleep">Sleep: Galway (3 nights)</span></div>
-          </div>
-          <p class="sum">A bare limestone landscape, a castle on the bay, then a city full of people in cowboy hats.</p>
-          <ul class="slots">
-            <li><span class="when">Morning</span><p>Take the coast road from Doolin through Fanore and around Black Head. It is narrow but one of the best drives on the trip. <span class="tip">The Cliffs of Moher site says this coastal road adds about 20 minutes compared with the direct road.</span></p></li>
-            <li><span class="when">Midday</span><p>Poulnabrone portal tomb, a Neolithic stone monument, and Aillwee Cave near Ballyvaughan. Lunch in Ballyvaughan.</p></li>
-            <li><span class="when">Afternoon</span><p>Stop at Kinvara for Dunguaire Castle, a 16th-century tower house on the water, then arrive in Galway by about 4 to 5 pm. Leave the car at the hotel for the whole weekend.</p></li>
-            <li><span class="when">Evening</span><p>The first Garth night is the Saturday show, so the city will be busy. Book dinner and wander the Latin Quarter. Pubs well known for sessions include Tigh Neachtain, Tí Joe Watty's, Tigh Cóilí and The Crane Bar.</p></li>
-          </ul>
-        </article>
-
-        <article class="day" data-day="4">
-          <div class="day-top">
-            <h3><small>Day 4 · Sun 30 May</small>Garth at Pearse Stadium</h3>
+            <h3><small>Day 3 · Sun 30 May</small>Garth at Pearse Stadium</h3>
             <div class="tags"><span class="tag">On foot all day</span><span class="tag sleep">Sleep: Galway</span></div>
           </div>
           <p class="sum">No car today. See the full plan in the <a href="#concert">concert night</a> section.</p>
@@ -417,9 +406,9 @@
           </ul>
         </article>
 
-        <article class="day" data-day="5">
+        <article class="day" data-day="4">
           <div class="day-top">
-            <h3><small>Day 5 · Mon 31 May</small>Connemara loop</h3>
+            <h3><small>Day 4 · Mon 31 May</small>Connemara loop</h3>
             <div class="tags"><span class="tag">Drive ~3.5 h + stops</span><span class="tag sleep">Sleep: Galway</span></div>
           </div>
           <p class="sum">A day in the car, which suits the morning after a stadium show. Mountains, lakes and a fjord, with no packing.</p>
@@ -428,31 +417,50 @@
             <li><span class="when">Midday</span><p>Kylemore Abbey is about 1 h 25 min from Galway. It opens 10:00 to 17:00 with last admission to the visitor experience at 16:00, and parking is free. <span class="tip">Eat at the Kylemore kitchen or bring a picnic for the lakeside walk.</span></p></li>
             <li><span class="when">Afternoon</span><p>Connemara National Park at Letterfrack has a short lower walk on Diamond Hill and a longer summit loop. Then Clifden and the Sky Road loop for the views.</p></li>
             <li><span class="when">Evening</span><p>Return on the N59 via Recess and Maam Cross, about 1 h 20 min, to the same Galway hotel.</p></li>
+            <li><span class="when">Swap</span><p>If the forecast says Tuesday is the wetter day, take the islands today and Connemara tomorrow (see Day 5). The ferry refunds in full if you cancel 24 hours before travel, so decide by Sunday morning. It means an early start after the show.</p></li>
+          </ul>
+        </article>
+
+        <article class="day" data-day="5">
+          <div class="day-top">
+            <h3><small>Day 5 · Tue 1 June</small>Aran Islands by ferry</h3>
+            <div class="tags"><span class="tag">Drive ~1 h each way + ferry</span><span class="tag sleep">Sleep: Galway</span></div>
+          </div>
+          <p class="sum">Sea air and a clifftop fort, with the car left on the mainland. If the forecast is poor, swap with Monday or let the islands go.</p>
+          <ul class="slots">
+            <li><span class="when">Morning</span><p>Drive to Rossaveel, about an hour from Galway, and check in 30 minutes before sailing. Ferries run all year, and the crossing to Inis Mór takes about 40 minutes. <span class="tip">There is also a seasonal 9:30 departure from Galway city if you would rather not drive. The late-May timetable is not published yet, so check aranislandferries.com.</span></p></li>
+            <li><span class="when">Midday</span><p>On Inis Mór, hire bikes in Kilronan or take a minibus tour. A pony and trap is another option. The main sight is Dún Aonghasa, a prehistoric fort on the cliff edge.</p></li>
+            <li><span class="when">Afternoon</span><p>Pubs and shops in Kilronan, then a return sailing with a comfortable buffer. Day-trip packages run up to about 6.5 hours, ferry included.</p></li>
+            <li><span class="when">Evening</span><p>Back in Galway, eat early and pack. Tomorrow is a long drive east.</p></li>
+            <li><span class="when">Swap</span><p>If Tuesday looks wet or windy, drive the Connemara loop instead (see Day 4), or take the islands on Monday if Monday is clearer. Connemara still works in showers. Bikes and ferries do not, and sailings can be cancelled in rough weather.</p></li>
           </ul>
         </article>
 
         <article class="day" data-day="6">
           <div class="day-top">
-            <h3><small>Day 6 · Tue 1 June</small>The quiet middle, back to Shannon</h3>
-            <div class="tags"><span class="tag">Drive ~3.5 h + stops</span><span class="tag sleep">Sleep: Bunratty / Limerick</span></div>
+            <h3><small>Day 6 · Wed 2 June</small>Clonmacnoise, then Malahide</h3>
+            <div class="tags"><span class="tag">Drive ~4 h + stops</span><span class="tag sleep">Sleep: Malahide</span></div>
           </div>
-          <p class="sum">Monasteries, a music town, a castle city and the prettiest village in Limerick.</p>
+          <p class="sum">One last stretch through the quiet middle of Ireland, a monastery on the Shannon, then the seaside village next to the airport.</p>
           <ul class="slots">
-            <li><span class="when">Morning</span><p>Leave Galway by about 9:30. Stop at Kilmacduagh monastic site near Gort, famous for its leaning round tower, and at Coole Park, Lady Gregory's former estate with woodland and lake walks.</p></li>
-            <li><span class="when">Midday</span><p>Lunch in Ennis. The town has several pubs known for music, including Cruises, Knox's and Preachers, and a medieval friary to see.</p></li>
-            <li><span class="when">Afternoon</span><p>Limerick for King John's Castle (optional), then Adare, a village of thatched cottages about 25 minutes south of the city.</p></li>
-            <li><span class="when">Evening</span><p>Farewell dinner in Adare, then 35 to 40 minutes to the Bunratty or Shannon area for the last night.</p></li>
+            <li><span class="when">Morning</span><p>Leave Galway by about 8:00 and drive east to Clonmacnoise, roughly 1 h 15 min to 1 h 30 min. This early medieval monastic site stands on the River Shannon. Allow 1.5 to 2 hours. <span class="tip">Buy the ticket online (adult €8 at the time of writing). The car park is limited to pre-booked visitors, and the OPW advises avoiding 10:30 to 15:00 on busy days. It usually opens at 9:00 in June, with last admission 45 minutes before closing.</span></p></li>
+            <li><span class="when">Midday</span><p>Lunch on site (a temporary café has been running while the visitor centre is redeveloped) or in Athlone, a short drive away.</p></li>
+            <li><span class="when">Afternoon</span><p>Drive to Malahide via the M6 and M4, about 2 hours. Keep the car: you need it tomorrow morning. Ask the hotel about parking.</p></li>
+            <li><span class="when">Evening</span><p>Walk the seafront, have dinner, and see Malahide Castle and its grounds if there is light left. <span class="tip">Want a taste of Dublin? The DART runs from Malahide into the centre. Trinity College and the Book of Kells need timed tickets booked ahead, but a city visit is optional.</span></p></li>
           </ul>
         </article>
 
         <article class="day" data-day="7">
           <div class="day-top">
-            <h3><small>Day 7 · Wed 2 June</small>Fly home</h3>
-            <div class="tags"><span class="tag">Drive ~15 min</span></div>
+            <h3><small>Day 7 · Thu 3 June</small>A last morning, then fly home</h3>
+            <div class="tags"><span class="tag">Drive ~40 min each way</span></div>
           </div>
-          <p class="sum">A short, calm morning.</p>
+          <p class="sum">The flight leaves at 16:35, so there is a free morning in the countryside north of Dublin. The car goes back before lunch.</p>
           <ul class="slots">
-            <li><span class="when">Morning</span><p>Fill the tank, return the car and allow 30 to 45 minutes for the check. Be at the airport at least two hours before departure. <span class="tip">Ireland is outside the Schengen area, so carry your passport or national ID card.</span></p></li>
+            <li><span class="when">Morning</span><p>Option A: Brú na Bóinne, home of Newgrange, about 35 minutes from the airport. Entry to the monuments is by guided tour only, from the visitor centre. The standard tour takes about 3 hours (Newgrange alone about 2). <span class="tip">Tickets go on sale 30 days ahead (about 4 May for this date) and sell out, so book the earliest slot. If you cannot get one, do option B.</span></p></li>
+            <li><span class="when">Morning</span><p>Option B, gentler: Malahide Castle and its grounds, or the Howth cliff walk, both close to the airport.</p></li>
+            <li><span class="when">Midday</span><p>Fill the tank, return the car at the Eastlands car hire facility by about 13:00 and allow 30 minutes for the check. <span class="tip">Ireland is outside the Schengen area, so carry your passport or national ID card.</span></p></li>
+            <li><span class="when">16:35</span><p>Flight home. Be at the airport at least two hours before departure, so by 14:35.</p></li>
           </ul>
         </article>
 
@@ -513,10 +521,9 @@
         <table>
           <thead><tr><th>Night</th><th>Where</th><th>Why</th></tr></thead>
           <tbody>
-            <tr><td>Thu 27 May</td><td>Bunratty / Shannon<span class="m">or Ennis, ~25 min away</span></td><td>Minutes from the airport, so no long drive after landing. Ennis is a livelier base if you want a trad session on arrival night.</td></tr>
             <tr><td>Fri 28 May</td><td>Doolin<span class="m">or Lahinch / Lisdoonvarna</span></td><td>Walk to the music pubs, no driving after a pint. Small village, so book early.</td></tr>
-            <tr><td>Sat 29 – Mon 31 May</td><td>Galway<span class="m">city centre, or Salthill for the stadium</span></td><td>Three nights, one check-in. Salthill is closer to the stadium. The Latin Quarter has the pubs and restaurants and is a taxi or shuttle from the stadium.</td></tr>
-            <tr><td>Tue 1 June</td><td>Bunratty / Limerick<span class="m">or Shannon</span></td><td>Short drive to the airport for the flight home.</td></tr>
+            <tr><td>Sat 29 May – Tue 1 June</td><td>Galway<span class="m">city centre, or Salthill for the stadium</span></td><td>Four nights, one check-in, and the car can stay parked on show day. Salthill is closer to the stadium. The Latin Quarter has the pubs and restaurants and is a taxi or shuttle from the stadium. Ask about parking.</td></tr>
+            <tr><td>Wed 2 June</td><td>Malahide<span class="m">or a hotel beside Dublin Airport</span></td><td>About 10 minutes from the airport, with a seafront, a castle and restaurants. You keep the car until Thursday morning, so ask about parking. The flight is not until 16:35, so there is no rush.</td></tr>
           </tbody>
         </table>
       </div>
@@ -532,15 +539,17 @@
       <div class="sec-head">
         <span class="sec-num">05</span>
         <h2>Swaps and rain plans</h2>
-        <p>Monday is the flexible day. Pick the version that suits your energy after the show.</p>
+        <p>Saturday and Monday are a flexible pair: one day for the Aran Islands, the other for Connemara. Let the forecast set the order.</p>
       </div>
       <div class="tbl-wrap">
         <table>
           <thead><tr><th>Option</th><th>What it is</th><th>Good for</th><th>Watch out</th></tr></thead>
           <tbody>
-            <tr><td>A · Connemara loop<span class="m">default</span></td><td>Kylemore Abbey, Connemara National Park, Clifden and the Sky Road by car.</td><td>A sit-down day after a late night, big scenery.</td><td>About 3.5 hours of driving; the weather can close in on the mountains.</td></tr>
-            <tr><td>B · Aran Islands</td><td>Ferry from Rossaveel to Inis Mór (about 40 min), bikes, Dún Aonghasa fort.</td><td>A walking and cycling day with sea air.</td><td>No cars on the ferry. Rossaveel is 37 km from Galway, so allow about an hour, and check in 30 minutes before sailing. Parking is €8 for 24 hours. Late-May timetable is not published yet.</td></tr>
-            <tr><td>C · Rain plan</td><td>Galway City Museum, then Aillwee Cave or Bunratty on the way back to Shannon.</td><td>Wet, windy days with poor visibility.</td><td>Cliffs of Moher can close in strong wind. Check the cliffsofmoher.ie status page.</td></tr>
+            <tr><td>A · Connemara Monday, islands Tuesday<span class="m">default</span></td><td>Connemara loop by car on Monday, then the ferry from Rossaveel to Inis Mór on Tuesday (about 40 min each way).</td><td>A day in the car, nothing to carry, the morning after the show. The island day is for fresher legs.</td><td>No cars on the ferry. Rossaveel is 37 km from Galway, so allow about an hour, and check in 30 minutes before sailing. Parking is €8 for 24 hours. Late-May timetable is not published yet.</td></tr>
+            <tr><td>B · Wetter Tuesday</td><td>The Aran Islands on Monday, Connemara on Tuesday.</td><td>Connemara still works in showers. Bikes and ferries do not, so give the islands the clearer day.</td><td>An early start after a late night. The ferry refunds in full up to 24 hours before travel, so decide by Sunday morning.</td></tr>
+            <tr><td>C · Wet all week</td><td>Connemara by car, mostly stopping indoors at Kylemore Abbey. Use the second day for Galway City Museum, Aillwee Cave or Dunguaire Castle at Kinvara.</td><td>Poor visibility and rough sea, when the islands would be a bad idea.</td><td>Skip the islands rather than fight the weather. The ferry can cancel sailings in rough seas anyway.</td></tr>
+            <tr><td>D · Thursday morning</td><td>Newgrange and Knowth (about 3 hours with the tour), or Malahide Castle and a Howth cliff walk.</td><td>Making use of the late flight at 16:35 without any stress.</td><td>Newgrange tickets go on sale 30 days ahead and sell out. Leave time to return the car by about 13:00.</td></tr>
+            <tr><td>E · Gentler Friday</td><td>Skip Bunratty and drive straight to Doolin, arriving by about 14:00.</td><td>After a 4 a.m. start from Denmark and a first drive on the left.</td><td>You lose the castle, but gain a long afternoon and an early night before the Cliffs.</td></tr>
           </tbody>
         </table>
       </div>
@@ -560,7 +569,7 @@
         <div class="card"><span class="n">02</span><h3>Narrow roads</h3><p>Many scenic roads are single-track with passing places. Pull in to the left, wave, and do not rush. A small or medium car is easier than a big one.</p></div>
         <div class="card"><span class="n">03</span><h3>Speed in km/h</h3><p>Limits are in km/h, and signs on rural roads are often lower than you expect. Typical limits are 50 in towns and 80 on regional roads. Check the signs.</p></div>
         <div class="card"><span class="n">04</span><h3>Automatic and insurance</h3><p>Automatics cost more but remove one thing to think about. Ask what the excess is and whether you can reduce it, and check what your credit card covers.</p></div>
-        <div class="card"><span class="n">05</span><h3>Fuel and tolls</h3><p>Fill up before small-town stretches in Clare and Connemara. Some motorway sections have tolls, so ask the rental desk how they are charged.</p></div>
+        <div class="card"><span class="n">05</span><h3>Fuel and tolls</h3><p>Fill up before small-town stretches in Clare and Connemara. The M50 around Dublin has a barrier-free toll with no booths, and some other roads have booths, so ask the rental desk how tolls are charged.</p></div>
         <div class="card"><span class="n">06</span><h3>Drink and drive</h3><p>The limit is low and the penalties are heavy. In Doolin and Galway, plan taxis or walk back, and let the driver be the designated one.</p></div>
       </div>
     </div>
@@ -594,6 +603,11 @@
         <li><a href="https://www.cliffsofmoher.ie/your-visit/visiting-the-cliffs/location-and-directions/">Cliffs of Moher: location and directions</a> (drive times, coastal road)</li>
         <li><a href="https://www.kylemoreabbey.com/">Kylemore Abbey: plan your visit</a> (opening times, drive time)</li>
         <li><a href="https://www.aranislandferries.com/rossaveel-ferry">Aran Island Ferries: Rossaveel</a> (sailings, check-in)</li>
+        <li><a href="https://www.aranislandferries.com/">Aran Island Ferries: booking</a> (full refund if cancelled 24 hours before travel)</li>
+        <li><a href="https://heritageireland.ie/places-to-visit/clonmacnoise/">Heritage Ireland: Clonmacnoise</a> (tickets, parking, opening times)</li>
+        <li><a href="https://ireland.com/things-to-do/attractions/bunratty-castle-and-folk-park">Ireland.com: Bunratty Castle and Folk Park</a> (check May hours and last entry)</li>
+        <li><a href="https://www.enterprise.com/en/car-rental-locations/ie/dublin-airport-i118.html">Enterprise: Dublin Airport car hire</a> (Eastlands facility, opening hours)</li>
+        <li><a href="https://www.heritageireland.ie/en/midlands-eastcoast/brunaboinnevisitorcentre/">Heritage Ireland: Brú na Bóinne</a> (Newgrange tickets, guided visits only)</li>
         <li><a href="https://fodors.fodors.com/world/europe/ireland/county-clare-galway-and-the-aran-islands/places/doolin/things-to-do/nightlife">Fodor's: Doolin pubs</a> (music from about 9:30)</li>
         <li><a href="https://visitclare.ie/trad-music-pubs-in-clare/">Visit Clare: trad music pubs</a> (Ennis and Doolin)</li>
         <li><a href="https://www.garda.ie/en/about-us/our-departments/office-of-corporate-communications/news-media/news-archive/ed-sheeran-concert-12th-13th-may-2018-galway.html">Garda: Pearse Stadium 2018 traffic plan</a> (precedent)</li>
@@ -606,7 +620,7 @@
 
 <footer>
   <div class="wrap">
-    <p>Made for a Garth Brooks road trip · Ireland · 27 May – 2 June 2027</p>
+    <p>Made for a Garth Brooks road trip · Ireland · 28 May – 3 June 2027</p>
     <p><a href="#top">Back to top</a> · <a href="#route">Route</a> · <a href="#concert">Concert night</a> · <a href="#checklist">Checklist</a></p>
     <p>Plans are suggestions. Verify opening times, prices and timetables before you go.</p>
   </div>
@@ -638,81 +652,95 @@
   tick(); setInterval(tick, 30000);
 
   /* ---------- Map ---------- */
-  var LAT_MAX = 53.75, LON_MIN = -10.30, K = 491, COS = 0.6;
+  var LAT_MAX = 53.75, LON_MIN = -10.30, K = 330, COS = 0.6;
   function P(lat, lon) { return [(lon - LON_MIN) * COS * K, (LAT_MAX - lat) * K]; }
   function pts(arr) { return arr.map(function (p) { var q = P(p[0], p[1]); return q[0].toFixed(1) + ',' + q[1].toFixed(1); }).join(' '); }
 
-  // [lat, lon, label, anchor, dx, dy, kind, days]
+  // [lat, lon, label, anchor, dx, dy, kind, days]. kind 'via' is a bend in the road with no marker.
   var places = {
-    snn:   [52.702, -8.924, 'Shannon airport', 'end', -9, 4, 'base', [1, 6, 7]],
-    bun:   [52.698, -8.812, 'Bunratty', 'start', 9, -4, 'base', [1]],
-    ennis: [52.844, -8.986, 'Ennis', 'end', -9, 4, 'stop', [2, 6]],
-    lah:   [52.934, -9.345, 'Lahinch', 'end', -9, 4, 'stop', [2]],
-    cliffs:[52.972, -9.426, 'Cliffs of Moher', 'end', -9, 5, 'stop', [2]],
-    doolin:[53.015, -9.378, 'Doolin', 'end', -9, 4, 'base', [2, 3]],
-    fanore:[53.113, -9.290, 'Fanore', 'end', -9, 6, 'stop', [3]],
-    bhead: [53.155, -9.265, 'Black Head', 'end', -9, -2, 'stop', [3]],
-    bally: [53.115, -9.153, 'Ballyvaughan', 'start', 6, 20, 'stop', [3]],
-    kin:   [53.139, -8.935, 'Kinvara', 'start', 9, 4, 'stop', [3]],
-    galway:[53.272, -9.056, 'Galway', 'start', 11, -6, 'show', [3, 4, 5, 6]],
-    ough:  [53.427, -9.325, 'Oughterard', 'start', 9, 4, 'stop', [5]],
-    maam:  [53.455, -9.540, 'Maam Cross', 'middle', 0, -10, 'stop', [5]],
-    leen:  [53.595, -9.708, 'Leenane', 'start', 9, 4, 'stop', [5]],
-    kyle:  [53.561, -9.877, 'Kylemore', 'end', -9, 4, 'stop', [5]],
-    clif:  [53.489, -10.019, 'Clifden', 'end', -9, 4, 'stop', [5]],
-    rec:   [53.459, -9.736, 'Recess', 'middle', 0, 20, 'stop', [5]],
-    gort:  [53.066, -8.820, 'Gort', 'start', 9, 4, 'stop', [6]],
-    lim:   [52.666, -8.627, 'Limerick', 'start', 9, 14, 'stop', [6]],
-    adare: [52.564, -8.790, 'Adare', 'start', 9, 4, 'stop', [6]]
+    dub:   [53.427, -6.245, 'Dublin airport', 'end', -11, 17, 'base', [1, 7]],
+    mal:   [53.451, -6.154, 'Malahide', 'start', 11, -6, 'base', [6, 7]],
+    newg:  [53.695, -6.475, 'Brú na Bóinne', 'end', -9, 4, 'stop', [7]],
+    naas:  [53.220, -6.660, '', '', 0, 0, 'via', []],
+    port:  [53.030, -7.300, '', '', 0, 0, 'via', []],
+    nen:   [52.860, -8.200, '', '', 0, 0, 'via', []],
+    lim:   [52.666, -8.627, 'Limerick', 'start', 10, 16, 'stop', [1]],
+    bun:   [52.698, -8.812, 'Bunratty', 'end', -9, 16, 'stop', [1]],
+    ennis: [52.844, -8.986, 'Ennis', 'end', -9, 4, 'stop', [1]],
+    lah:   [52.934, -9.345, 'Lahinch', 'end', -9, 12, 'stop', [1]],
+    cliffs:[52.972, -9.426, 'Cliffs of Moher', 'end', -9, 4, 'stop', [2]],
+    doolin:[53.015, -9.378, 'Doolin', 'end', -9, -2, 'base', [1, 2]],
+    fanore:[53.113, -9.290, 'Fanore', 'end', -9, 3, 'stop', [2]],
+    bhead: [53.155, -9.265, 'Black Head', 'start', 9, -6, 'stop', [2]],
+    bally: [53.115, -9.153, 'Ballyvaughan', 'middle', 0, 22, 'stop', [2]],
+    kin:   [53.139, -8.935, 'Kinvara', 'start', 9, 14, 'stop', [2]],
+    galway:[53.272, -9.056, 'Galway', 'start', 11, -6, 'show', [2, 3, 4, 5, 6]],
+    ross:  [53.268, -9.565, 'Rossaveel', 'middle', 0, -12, 'stop', [5]],
+    kil:   [53.119, -9.667, 'Kilronan', 'middle', 0, 20, 'stop', [5]],
+    dun:   [53.123, -9.766, 'Dún Aonghasa', 'end', -9, -6, 'stop', [5]],
+    ough:  [53.427, -9.325, 'Oughterard', 'start', 9, 4, 'stop', [4]],
+    maam:  [53.455, -9.540, 'Maam Cross', 'middle', 0, -10, 'stop', [4]],
+    leen:  [53.595, -9.708, 'Leenane', 'start', 9, 4, 'stop', [4]],
+    kyle:  [53.561, -9.877, 'Kylemore', 'end', -9, 4, 'stop', [4]],
+    clif:  [53.489, -10.019, 'Clifden', 'end', -9, 4, 'stop', [4]],
+    rec:   [53.459, -9.736, 'Recess', 'middle', 0, 20, 'stop', [4]],
+    ball:  [53.330, -8.220, '', '', 0, 0, 'via', []],
+    clon:  [53.326, -7.986, 'Clonmacnoise', 'middle', 0, -12, 'stop', [6]],
+    ath:   [53.423, -7.940, '', '', 0, 0, 'via', []],
+    kinn:  [53.450, -7.100, '', '', 0, 0, 'via', []]
   };
 
-  // Routes: day, colour, ordered place ids, optional dashed return leg
+  // Routes: day, colour, ordered place ids, optional dotted leg (ferry or on foot)
   var routes = [
-    { day: 1, c: '#e8a33d', ids: ['snn', 'bun'] },
-    { day: 2, c: '#e0674f', ids: ['bun', 'ennis', 'lah', 'cliffs', 'doolin'] },
-    { day: 3, c: '#4fb3a9', ids: ['doolin', 'fanore', 'bhead', 'bally', 'kin', 'galway'] },
-    { day: 5, c: '#9c86f0', ids: ['galway', 'ough', 'maam', 'leen', 'kyle', 'clif'] },
-    { day: 5, c: '#9c86f0', ids: ['clif', 'rec', 'maam', 'ough', 'galway'], back: true },
-    { day: 6, c: '#6fbf73', ids: ['galway', 'gort', 'ennis', 'lim', 'adare', 'snn'] }
+    { day: 1, c: '#e8a33d', ids: ['dub', 'naas', 'port', 'nen', 'lim', 'bun', 'ennis', 'lah', 'doolin'] },
+    { day: 2, c: '#e0674f', ids: ['doolin', 'cliffs', 'doolin', 'fanore', 'bhead', 'bally', 'kin', 'galway'] },
+    { day: 4, c: '#9c86f0', ids: ['galway', 'ough', 'maam', 'leen', 'kyle', 'clif'] },
+    { day: 4, c: '#9c86f0', ids: ['clif', 'rec', 'maam', 'ough', 'galway'], back: true },
+    { day: 5, c: '#4fb3a9', ids: ['galway', 'ross'] },
+    { day: 5, c: '#4fb3a9', ids: ['ross', 'kil'], back: true },
+    { day: 5, c: '#4fb3a9', ids: ['kil', 'dun'], back: true },
+    { day: 6, c: '#6fbf73', ids: ['galway', 'ball', 'clon', 'ath', 'kinn', 'mal'] },
+    { day: 7, c: '#e8a33d', ids: ['mal', 'newg', 'dub'], back: true }
   ];
 
   var dayInfo = [
-    { d: 1, t: 'Thu 27 May', s: 'Land at Shannon, short hop to Bunratty', c: '#e8a33d' },
-    { d: 2, t: 'Fri 28 May', s: 'Cliffs of Moher, then Doolin for the music', c: '#e0674f' },
-    { d: 3, t: 'Sat 29 May', s: 'Coast road through the Burren to Galway', c: '#4fb3a9' },
-    { d: 4, t: 'Sun 30 May', s: 'Galway on foot, Garth at Pearse Stadium', c: '#e8a33d' },
-    { d: 5, t: 'Mon 31 May', s: 'Connemara loop: Kylemore, Clifden, Sky Road', c: '#9c86f0' },
-    { d: 6, t: 'Tue 1 June', s: 'Gort, Ennis, Limerick, Adare, back to Shannon', c: '#6fbf73' },
-    { d: 7, t: 'Wed 2 June', s: 'Return the car and fly home', c: '#e8a33d' }
+    { d: 1, t: 'Fri 28 May', s: 'Dublin airport to Doolin, via Bunratty', c: '#e8a33d' },
+    { d: 2, t: 'Sat 29 May', s: 'Cliffs of Moher, then the Burren coast to Galway', c: '#e0674f' },
+    { d: 3, t: 'Sun 30 May', s: 'Galway on foot, Garth at Pearse Stadium', c: '#e8a33d' },
+    { d: 4, t: 'Mon 31 May', s: 'Connemara loop (the islands if Tuesday is wetter)', c: '#9c86f0' },
+    { d: 5, t: 'Tue 1 June', s: 'Aran Islands by ferry (Connemara if it is wet)', c: '#4fb3a9' },
+    { d: 6, t: 'Wed 2 June', s: 'Clonmacnoise, then Malahide', c: '#6fbf73' },
+    { d: 7, t: 'Thu 3 June', s: 'Newgrange or Malahide, then the 16:35 flight', c: '#e8a33d' }
   ];
 
-  var land1 = [
+  // One land mass: Connemara and Clare down the west, the Shannon estuary, the south edge, then the east coast up past Dublin.
+  var land = [
     [53.75,-10.05],[53.62,-10.08],[53.52,-10.10],[53.40,-10.24],[53.39,-10.00],[53.385,-9.93],[53.34,-9.85],[53.315,-9.75],
     [53.30,-9.68],[53.265,-9.56],[53.245,-9.31],[53.245,-9.17],[53.255,-9.08],[53.275,-9.02],[53.265,-8.95],[53.23,-8.89],
     [53.17,-8.88],[53.135,-8.92],[53.15,-9.04],[53.10,-9.15],[53.175,-9.20],[53.175,-9.30],[53.12,-9.34],[53.05,-9.42],
     [53.02,-9.45],[52.98,-9.49],[52.935,-9.54],[52.925,-9.42],[52.915,-9.40],[52.85,-9.47],[52.77,-9.51],[52.73,-9.56],
     [52.68,-9.68],[52.585,-9.90],[52.555,-9.95],[52.575,-9.80],[52.60,-9.70],[52.635,-9.48],[52.66,-9.30],[52.68,-9.12],
-    [52.69,-8.98],[52.68,-8.90],[52.675,-8.75],[52.668,-8.63],[52.668,-8.40],[53.75,-8.40]
+    [52.69,-8.98],[52.68,-8.90],[52.675,-8.75],[52.668,-8.63],
+    [52.662,-8.63],[52.645,-8.70],[52.62,-8.85],[52.60,-8.98],[52.61,-9.10],[52.575,-9.37],[52.51,-9.67],[52.50,-9.75],[52.45,-9.95],
+    [52.45,-6.36],[52.57,-6.19],[52.65,-6.22],[52.80,-6.15],[52.98,-6.04],[53.14,-6.06],[53.20,-6.10],[53.28,-6.10],
+    [53.295,-6.13],[53.33,-6.21],[53.365,-6.19],[53.375,-6.055],[53.395,-6.075],[53.42,-6.13],[53.45,-6.15],[53.485,-6.12],
+    [53.52,-6.09],[53.58,-6.11],[53.61,-6.18],[53.68,-6.23],[53.72,-6.24],[53.75,-6.25]
   ];
-  var land2 = [
-    [52.45,-9.95],[52.50,-9.75],[52.51,-9.67],[52.575,-9.37],[52.61,-9.10],[52.60,-8.98],[52.62,-8.85],[52.645,-8.70],
-    [52.662,-8.63],[52.662,-8.40],[52.45,-8.40]
-  ];
-  var aran = [[53.145, -9.80], [53.125, -9.72], [53.095, -9.64]];
+  var aran = [[53.135, -9.79], [53.123, -9.766], [53.120, -9.667], [53.105, -9.63]];
 
   var svg = document.getElementById('map');
   var html = '';
-  html += '<polygon class="land" points="' + pts(land1) + '"/>';
-  html += '<polygon class="land" points="' + pts(land2) + '"/>';
+  html += '<polygon class="land" points="' + pts(land) + '"/>';
   html += '<polyline class="aran" points="' + pts(aran) + '"/>';
-  var ip = P(53.125, -9.667);
-  html += '<text x="' + ip[0] + '" y="' + (ip[1] - 16) + '" text-anchor="middle" style="font:500 11px Inter,sans-serif;fill:var(--muted)">Aran Islands</text>';
+  var ip = P(53.175, -9.74);
+  html += '<text x="' + ip[0].toFixed(1) + '" y="' + ip[1].toFixed(1) + '" text-anchor="middle" style="font:500 11px Inter,sans-serif;fill:var(--muted)">Aran Islands</text>';
   routes.forEach(function (r) {
     var p = r.ids.map(function (id) { return [places[id][0], places[id][1]]; });
     html += '<polyline class="route' + (r.back ? ' back' : '') + '" data-day="' + r.day + '" stroke="' + r.c + '" points="' + pts(p) + '"/>';
   });
   Object.keys(places).forEach(function (id) {
     var pl = places[id], xy = P(pl[0], pl[1]);
+    if (pl[6] === 'via') return;
     html += '<g class="pt ' + pl[6] + '" data-days="' + pl[7].join(',') + '">' +
       '<circle cx="' + xy[0].toFixed(1) + '" cy="' + xy[1].toFixed(1) + '" r="' + (pl[6] === 'stop' ? 5 : 8) + '"/>' +
       '<text x="' + (xy[0] + pl[4]).toFixed(1) + '" y="' + (xy[1] + pl[5]).toFixed(1) + '" text-anchor="' + pl[3] + '">' + pl[2] + '</text></g>';
@@ -759,13 +787,15 @@
 
   /* ---------- Checklist ---------- */
   var items = [
-    ['flights', 'Book flights to Shannon', 'Thu 27 May in, Wed 2 June out. Check the first and last flight times against Days 1 and 7.'],
-    ['car', 'Book the rental car', 'Automatic, pick-up and return at Shannon. Check excess and fuel policy.'],
-    ['n1', 'Hotel Thu 27 May: Bunratty / Shannon', 'Free cancellation until you are sure of the flights.'],
-    ['n2', 'Hotel Fri 28 May: Doolin', 'Small village, book early.'],
-    ['n3', 'Hotel Sat 29 – Mon 31 May: Galway', 'The hard one. Book first, refundable.'],
-    ['n6', 'Hotel Tue 1 June: Bunratty / Limerick', 'Close to the airport.'],
-    ['cliffs', 'Cliffs of Moher timed ticket', 'Choose a slot before 11:00. Book at cliffsofmoher.ie.'],
+    ['flights', 'Book flights: Dublin in Fri 28 May, out Thu 3 June', 'The plan assumes FR633 lands at 08:05 and FR632 leaves at 16:35. If the times change, adjust Day 1 and Day 7.'],
+    ['car', 'Book the rental car', 'Automatic, pick-up and return at Dublin Airport, keeping it until Thursday morning. Check excess, fuel policy and how the M50 toll is charged.'],
+    ['n1', 'Hotel Fri 28 May: Doolin', 'Small village, book early. Free cancellation until you are sure of the flights.'],
+    ['n3', 'Hotel Sat 29 May – Tue 1 June: Galway', 'The hard one. Book first, refundable. Ask about parking.'],
+    ['n6', 'Hotel Wed 2 June: Malahide', 'About 10 minutes from the airport. Ask about parking, since you keep the car.'],
+    ['cliffs', 'Cliffs of Moher timed ticket (Sat 29 May)', 'Choose the earliest slot you can. Book at cliffsofmoher.ie.'],
+    ['aran', 'Aran Islands ferry (Mon 31 May or Tue 1 June)', 'Pick the day from the forecast. Full refund if you cancel 24 hours before sailing.'],
+    ['clon', 'Clonmacnoise ticket (Wed 2 June)', 'Book online at heritageireland.ie. The car park is for pre-booked visitors.'],
+    ['newg', 'Newgrange tickets (Thu 3 June, optional)', 'On sale 30 days ahead, so about 4 May. Book the earliest slot at heritageireland.ie.'],
     ['kyle', 'Kylemore Abbey ticket (optional)', 'Last admission to the visitor experience is 16:00.'],
     ['dinner', 'Saturday dinner in Galway', 'The Saturday show brings crowds into the city.'],
     ['tix', 'Save the Garth tickets in both wallets', 'Use Manage My Tickets to transfer one ticket to your partner.'],
@@ -774,7 +804,7 @@
     ['health', 'EU health card and travel insurance', 'Bring the blue EU health card and check what insurance covers.'],
     ['rain', 'Rain jackets and layers', 'Late May is mild and changeable on the west coast.']
   ];
-  var KEY = 'garth-ireland-2027-checklist';
+  var KEY = 'garth-ireland-2027-checklist-v2';
   var saved = {};
   try { saved = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) {}
   var ul = document.getElementById('checks');

@@ -1,8 +1,8 @@
-# Shannon to Galway, with Garth at the end
+# Dublin to Galway, with Garth in the middle
 
-A single-page trip guide for a Garth Brooks road trip in Ireland, **27 May – 2 June 2027**:
-fly into Shannon, rent a car, drive the Clare coast, the Burren, Galway and Connemara,
-and see Garth at Pearse Stadium on **Sunday 30 May 2027, 18:00**.
+A single-page trip guide for a Garth Brooks road trip in Ireland, **28 May – 3 June 2027**:
+fly into Dublin, rent a car, drive the Clare coast, the Burren, Galway, Connemara and the
+Aran Islands, and see Garth at Pearse Stadium on **Sunday 30 May 2027, 18:00**.
 
 Open `index.html` in a browser. There is no build step and no dependencies
 (Google Fonts load from the web, with system fonts as a fallback).
@@ -22,12 +22,12 @@ Open `index.html` in a browser. There is no build step and no dependencies
 Everything lives in `index.html`:
 
 - Day cards: the `<article class="day">` blocks
-- Map places, routes and coastline: the `places`, `routes` and `land1` / `land2` arrays in the script at the bottom
+- Map places, routes and coastline: the `places`, `routes`, `dayInfo` and `land` arrays in the script at the bottom
 - Checklist items: the `items` array
 
 ## Publish with GitHub Pages
 
-Repository settings, Pages, deploy from branch `main`, folder `/ (root)`.
+Repository settings, Pages, deploy from branch `master`, folder `/ (root)`.
 Note that a public repo and Pages site make the trip dates public.
 
 Opening hours, prices and timetables were checked in December 2026 and may change. Verify before you go.
