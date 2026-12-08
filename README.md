@@ -1,6 +1,6 @@
 # Dublin to Galway, with Garth in the middle
 
-A single-page trip guide for a Garth Brooks road trip in Ireland, **28 May – 3 June 2027**:
+A single-page trip guide for a Garth Brooks road trip in Ireland, **28 May – 2 June 2027**:
 fly into Dublin, rent a car, drive the Clare coast, the Burren, Galway, Connemara and the
 Aran Islands, and see Garth at Pearse Stadium on **Sunday 30 May 2027, 18:00**.
 
@@ -11,7 +11,7 @@ Open `index.html` in a browser. There is no build step and no dependencies
 
 - Countdown to the concert
 - Schematic route map with a highlight for each day
-- Day-by-day plan (7 days, 6 nights)
+- Day-by-day plan (6 days, 5 nights)
 - Concert-night plan
 - Where to sleep, swap options and rain plans, driving tips
 - A checklist whose ticks are saved in the browser (localStorage)
