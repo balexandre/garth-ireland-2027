@@ -16,7 +16,7 @@ Open `index.html` in a browser. There is no build step and no dependencies
 - Where to sleep, swap options and rain plans, driving tips
 - A checklist whose ticks are saved in the browser (localStorage)
 - Light and dark theme
-- A round "GB" favicon (`favicon.svg`) and a touch icon (`apple-touch-icon.png`)
+- A round "gb" favicon (`favicon.svg`) and a touch icon (`apple-touch-icon.png`)
 
 ## Editing
 
